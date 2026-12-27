@@ -12,6 +12,3 @@ Then I realized I need to assign metadata info, and need to do a diseased versus
 But I was analysing it all togethter in a UMAP. I felt the pain my Macbook air felt running all that. 
 
 Learning Python
-# Set your identity (required for commits)
-git config --global user.name "stutikhadka"
-git config --global user.email "haze46392@gmail.com"
