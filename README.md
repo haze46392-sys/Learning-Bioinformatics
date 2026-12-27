@@ -11,4 +11,6 @@ Yesterday, I was completing a single cell RNA seq on R course, that had an assig
 Then I realized I need to assign metadata info, and need to do a diseased versus control analysis.
 But I was analysing it all togethter in a UMAP. I felt the pain my Macbook air felt running all that. 
 
-Learning Python
+* Learning Python
+* Learning git
+* Leanring markdown
