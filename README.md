@@ -29,8 +29,7 @@ Ok I understood today that for loops can be used for something definite
 eg
 
 
-```
-python
+```python
 i=0
 numbers = [2,3,5,6,7,8,9]
 for i in numbers:
@@ -46,9 +45,8 @@ for i in numbers:
    error 1= line 4, i%2=0 is wrong, lets try correcting line 4, and putting i%2==0
    error 2= indentation before break is incorrect
 
-```
-python
- i=0
+```python
+i=0
 numbers = [2,3,5,6,7,8,9]
 for i in numbers:
    if i%2==0:
