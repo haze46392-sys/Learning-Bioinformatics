@@ -5,7 +5,7 @@ I practiced the examples on the for loops and while loops section down some simp
 One funny example is this, where I typed the code and I got the output 4 times.
 #code example 4
 
-```python 
+
 numbers = [3,7,11,15]
 target = 9
 for n in numbers:
@@ -15,5 +15,5 @@ for n in numbers:
 	else:
 		print(target, "not found")
 
-    12.28.26 Day 2 to follow up real progress```
+    12.28.26 Day 2 to follow up real progress
 		
