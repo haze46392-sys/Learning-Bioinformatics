@@ -5,7 +5,8 @@ I practiced the examples on the for loops and while loops section down some simp
 One funny example is this, where I typed the code and I got the output 4 times.
 #code example 4
 
-```pythonnumbers = [3,7,11,15]
+```python 
+numbers = [3,7,11,15]
 target = 9
 for n in numbers:
 	if n == target:
