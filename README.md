@@ -34,7 +34,7 @@ for i in numbers:
       print('numbers does not have even numbers.')
       ```
 
-   I just typed this command line out of my memory and lets see it works on code editor.
+   I just typed this command line out of my memory and lets see if it works on code editor.
    error 1= line 4, i%2=0 is wrong, lets try correcting line 4, and putting i%2==0
    error 2= indentation before break is incorrect
 
