@@ -52,7 +52,7 @@ for i in numbers:
 
 The  second box of code worked and output is numbers has even numbers.
 
-Well after spending about hour everyday on quiz, some practice questions and some frustrating I guess things are on the go.
+Well after spending about an hour everyday on quiz, some practice questions and getting frustrated for four days I think things are on the go.
 
 
 * Learning git
