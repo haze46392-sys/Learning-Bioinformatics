@@ -91,7 +91,7 @@ for n in numbers:
 
 
 12.28.26 Day 2 to follow up real progress
-Defining a function. I figure after ifs, for loops and while loops, this is another trait of programing that would be integral to analysing seq data.
+Defining a function:
 
 ```python
 def has_stop_codon(dna,0)
