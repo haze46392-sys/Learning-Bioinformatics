@@ -87,6 +87,25 @@ for n in numbers:
 		break
 	else:
 		print(target, "not found")
+```
 
-    12.28.26 Day 2 to follow up real progress
+
+12.28.26 Day 2 to follow up real progress
+Defining a function. I figure after ifs, for loops and while loops, this is another trait of programing that would be integral to analysing seq data.
+
+```python
+def has_stop_codon(dna,0)
+has_stop_codon=False
+stop_codon=('tga','tag','taa') #couldnt remember what the stop codons were, its been ages since studied the deoxyribonucleic whatever acid
+	for i in range(o,len(dna),3):
+		codon=(i,i+3).lower #couldnt remember if this was right, it was but need to add .lower
+	if codon in stop_codon:
+		has_stop_codon=TRUE
+		break
+```
+This code has so many errors.
+
+But thats for tomorrow to fix, I was typing it on online code editor and if an error came in output asking gemini, I had several indentation errors and syntax errors.
+
+
 
