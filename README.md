@@ -39,7 +39,9 @@ for i in numbers:
           break
    else:
       print('numbers does not have even numbers.')
-      ```
+	  
+```
+
 
    I just typed this command line out of my memory and lets see if it works on code editor.
    error 1= line 4, i%2=0 is wrong, lets try correcting line 4, and putting i%2==0
@@ -55,7 +57,7 @@ for i in numbers:
        break
    else:
       print('numbers does not have even numbers.')
-      ```
+```
 
 
 #The second box of code worked and output is numbers has even numbers.
@@ -65,6 +67,8 @@ for i in numbers:
 
 * Learning git
 * Learning markdown
+
+
 ---
 12.27.26 Day 1 of real progress
 The following examples are taken from pynative.com. 
@@ -74,6 +78,7 @@ One funny example is this, where I typed the code and I got the output 4 times.
 #code example 4
 
 
+```python
 numbers = [3,7,11,15]
 target = 9
 for n in numbers:
