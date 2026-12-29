@@ -65,4 +65,23 @@ for i in numbers:
 
 * Learning git
 * Learning markdown
+---
+12.27.26 Day 1 of real progress
+The following examples are taken from pynative.com. 
+I practiced the examples on the for loops and while loops section down some simple examples 
+
+One funny example is this, where I typed the code and I got the output 4 times.
+#code example 4
+
+
+numbers = [3,7,11,15]
+target = 9
+for n in numbers:
+	if n == target:
+		print(target, "found")
+		break
+	else:
+		print(target, "not found")
+
+    12.28.26 Day 2 to follow up real progress
 
