@@ -91,6 +91,7 @@ for n in numbers:
 
 
 12.28.26 Day 2 to follow up real progress
+
 Defining a function:
 
 ```python
