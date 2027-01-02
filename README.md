@@ -95,18 +95,35 @@ for n in numbers:
 Defining a function:
 
 ```python
-def has_stop_codon(dna,0)
-has_stop_codon=False
-stop_codon=('tga','tag','taa') #couldnt remember what the stop codons were, its been ages since studied the deoxyribonucleic whatever acid
-	for i in range(o,len(dna),3):
-		codon=(i,i+3).lower #couldnt remember if this was right, it was but need to add .lower
-	if codon in stop_codon:
-		has_stop_codon=TRUE
-		break
+dna = 'tgatagatgcgattg'
+def has_stop_codon(dna):
+  stop_codon=('tga','tag','taa')
+  for i in range(0,len(dna),3):
+    codon=dna[i:i+3].lower()
+    if codon in stop_codon:
+      return True
+    else:
+      return False
+print(has_stop_codon(dna))
+		
 ```
-This code has so many errors.
+I fixed the def function for defining the stop codon with help of Google gemini. 
+I also learnt today the with open function.
+i.e. 
+```python
+with open ('filename', 'r') as myfile:
+	myfile.seek(0)
+	myfile.read())
+```
+myfile is the variable name given to the file that you open. you can also add your filepath directly inside the parentheses.
+If you just write myfile.read() it will read the file and then close with no output.
+so, .seek(0) function will locate the beginning of the the file and then actually read.
+however in google colab I had to use the wrap it in the print parentheses i.e.
+```python
+print(myfile.read())
+```
 
-But thats for tomorrow to fix, I was typing it on online code editor and if an error came in output asking gemini, I had several indentation errors and syntax errors.
+
 
 
 
